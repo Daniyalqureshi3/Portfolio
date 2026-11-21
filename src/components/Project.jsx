@@ -10,6 +10,9 @@ const Project = () => {
   My Personal  <span className="text-white/85" id='projects'>Project </span>
 </h1>
 
+<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-7 mt-11">
+  {/* yahan project aen gey */}
+</div>
 
       
     </div>

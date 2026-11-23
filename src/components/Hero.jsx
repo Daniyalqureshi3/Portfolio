@@ -144,12 +144,14 @@ const titles = [
 
 {/* Right side: Image */}
 <div className="w-full flex items-center justify-center">
-  <div className="w-64 h-64 md:w-90 md:h-100 rounded-full overflow-hidden border-4 border-blue-500/40 shadow-[0_0_35px_rgba(59,130,246,0.25)]">
-    <img
-      src={profile}
-      alt="Profile"
-      className="w-full h-full object-cover object-center"
-    />
+  <div className="rounded-full shadow-[0_0_15px_5px_rgba(59,130,246,0.25),0_0_40px_12px_rgba(59,130,246,0.18)]">
+    <div className="w-64 h-64 md:w-90 md:h-100 rounded-full overflow-hidden border-4 border-blue-400/70">
+      <img
+        src={profile}
+        alt="Profile"
+        className="w-full h-full object-cover object-center"
+      />
+    </div>
   </div>
 </div>
 

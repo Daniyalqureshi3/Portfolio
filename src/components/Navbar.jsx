@@ -29,10 +29,14 @@ const Navbar = () => {
             </a>
           ))}
         </div>
-
-        <a href="#contact" className="navbar-cta">
-          Let's Talk <span></span>
-        </a>
+<a
+  href="https://wa.me/923233717607"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="navbar-cta"
+>
+  Let's Talk <span></span>
+</a>
 
         <button
           type="button"

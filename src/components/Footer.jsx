@@ -84,6 +84,7 @@ const Footer = () => {
               href="#contact"
               className="group flex w-fit items-center gap-3 rounded-xl border border-sky-400/30 bg-sky-400/[0.07] px-5 py-3 font-ClashDisplay text-sm font-semibold tracking-wide text-sky-300 transition-all duration-300 hover:border-sky-300/60 hover:bg-sky-400/15 hover:text-sky-200"
             >
+              <a href="https://wa.me/923233717607" target="_blank" rel="noopener noreferrer" className="navbar-cta"></a>
               Get In Touch
               <span className="transition-transform duration-300 group-hover:translate-x-1">
                 →

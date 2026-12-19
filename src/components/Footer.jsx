@@ -50,6 +50,8 @@ const Footer = () => {
                 <FaLinkedinIn size={19} />
               </a>
             </div>
+
+            
           </div>
 
           <div className="flex flex-col gap-5">

@@ -1,5 +1,6 @@
 import React from 'react'
 
+
 const Project = () => {
 const projects = [
   {
@@ -7,7 +8,7 @@ const projects = [
     title: "AI Fitness Coach",
     category: "AI & Full Stack",
     description: "An AI-powered fitness platform that provides personalized diet plans, workout plans, and fitness guidance.",
-    image: "",
+    image: "image1.png",
     technologies: ["React", "Node.js", "Express", "MongoDB", "AI API"],
     features: [
       "AI Chatbot",
@@ -15,8 +16,8 @@ const projects = [
       "Workout Plans",
       "Progress Tracking"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://ai-fitness-olive.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/AI-fitness.git"
   },
   {
     id: 2,
@@ -31,8 +32,8 @@ const projects = [
       "Wishlist",
       "Order Management"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://wondercloths-qv35.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/Wondercloths.git"
   },
   {
     id: 3,
@@ -47,8 +48,8 @@ const projects = [
       "Favourite Books",
       "Borrow and Return Books"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://library-system-gray-tau.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/Library-system.git"
   },
   {
     id: 4,
@@ -63,8 +64,8 @@ const projects = [
       "Inventory Management",
       "Stock Reports"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://stock-management-os7q.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/Stock-Management.git"
   },
   {
     id: 5,
@@ -79,8 +80,8 @@ const projects = [
       "Monthly Summary",
       "Expense History"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://expense-tracker-puce-eight-61.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/EXPENSE-TRACKER.git"
   },
   {
     id: 6,
@@ -95,8 +96,8 @@ const projects = [
       "Score Calculation",
       "Result Summary"
     ],
-    liveLink: "",
-    githubLink: ""
+    liveLink: "https://quiz-game-swart-ten.vercel.app/",
+    githubLink: "https://github.com/Daniyalqureshi3/QUIZ-GAME.git"
   }
 ];
   return (

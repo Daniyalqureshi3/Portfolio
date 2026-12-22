@@ -1,9 +1,104 @@
 import React from 'react'
 
 const Project = () => {
-  const porject =[
-    
-  ]
+const projects = [
+  {
+    id: 1,
+    title: "AI Fitness Coach",
+    category: "AI & Full Stack",
+    description: "An AI-powered fitness platform that provides personalized diet plans, workout plans, and fitness guidance.",
+    image: "",
+    technologies: ["React", "Node.js", "Express", "MongoDB", "AI API"],
+    features: [
+      "AI Chatbot",
+      "Personalized Diet Plans",
+      "Workout Plans",
+      "Progress Tracking"
+    ],
+    liveLink: "",
+    githubLink: ""
+  },
+  {
+    id: 2,
+    title: "Veyron Outfit",
+    category: "E-commerce",
+    description: "An online clothing store with product browsing, shopping cart, and order management.",
+    image: "",
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    features: [
+      "Product Listing",
+      "Shopping Cart",
+      "Wishlist",
+      "Order Management"
+    ],
+    liveLink: "",
+    githubLink: ""
+  },
+  {
+    id: 3,
+    title: "BookVerse",
+    category: "Library Management",
+    description: "A digital library platform to explore, manage, and organize books.",
+    image: "",
+    technologies: ["React", "Context API", "JavaScript", "Tailwind CSS"],
+    features: [
+      "Book Search",
+      "Category Filters",
+      "Favourite Books",
+      "Borrow and Return Books"
+    ],
+    liveLink: "",
+    githubLink: ""
+  },
+  {
+    id: 4,
+    title: "Stock Management",
+    category: "Management System",
+    description: "A system to manage products, inventory, and stock operations.",
+    image: "",
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    features: [
+      "Add and Update Products",
+      "Stock Tracking",
+      "Inventory Management",
+      "Stock Reports"
+    ],
+    liveLink: "",
+    githubLink: ""
+  },
+  {
+    id: 5,
+    title: "Expense Tracker",
+    category: "Finance Management",
+    description: "An application to record expenses, manage budgets, and track spending.",
+    image: "",
+    technologies: ["React", "JavaScript", "Tailwind CSS"],
+    features: [
+      "Add Expenses",
+      "Expense Categories",
+      "Monthly Summary",
+      "Expense History"
+    ],
+    liveLink: "",
+    githubLink: ""
+  },
+  {
+    id: 6,
+    title: "Quiz App",
+    category: "Quiz Application",
+    description: "An interactive quiz application where users can attempt MCQs and view their results.",
+    image: "",
+    technologies: ["React", "JavaScript", "Tailwind CSS"],
+    features: [
+      "MCQs",
+      "Quiz Timer",
+      "Score Calculation",
+      "Result Summary"
+    ],
+    liveLink: "",
+    githubLink: ""
+  }
+];
   return (
     <div className='pt-20 flex flex-col gap-4'>
       <h1 className="mb-6 text-center font-Panchang text-2xl font-bold tracking-wide text-[#c4b5fd] drop-shadow-[0_0_14px_rgba(196,181,253,0.2)] transition-all duration-300 hover:scale-[1.03] hover:text-[#ddd6fe] hover:drop-shadow-[0_0_20px_rgba(196,181,253,0.45)] sm:text-3xl md:text-5xl scroll-mt-24" id='journey'>

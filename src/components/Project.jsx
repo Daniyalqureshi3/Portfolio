@@ -1,5 +1,10 @@
 import React from 'react'
-
+import image1 from "../assets/image1.png";
+import image2 from "../assets/image2.png";
+import image3 from "../assets/image3.png";
+import image4 from "../assets/image4.png";
+import image5 from "../assets/image5.png";
+import image6 from "../assets/image6.png";
 
 const Project = () => {
 const projects = [
@@ -8,7 +13,7 @@ const projects = [
     title: "AI Fitness Coach",
     category: "AI & Full Stack",
     description: "An AI-powered fitness platform that provides personalized diet plans, workout plans, and fitness guidance.",
-    image: "image1.png",
+    image: image1,
     technologies: ["React", "Node.js", "Express", "MongoDB", "AI API"],
     features: [
       "AI Chatbot",
@@ -24,7 +29,7 @@ const projects = [
     title: "Veyron Outfit",
     category: "E-commerce",
     description: "An online clothing store with product browsing, shopping cart, and order management.",
-    image: "",
+    image: image2,
     technologies: ["React", "Node.js", "Express", "MongoDB"],
     features: [
       "Product Listing",
@@ -40,7 +45,7 @@ const projects = [
     title: "BookVerse",
     category: "Library Management",
     description: "A digital library platform to explore, manage, and organize books.",
-    image: "",
+    image: image3,
     technologies: ["React", "Context API", "JavaScript", "Tailwind CSS"],
     features: [
       "Book Search",
@@ -56,8 +61,8 @@ const projects = [
     title: "Stock Management",
     category: "Management System",
     description: "A system to manage products, inventory, and stock operations.",
-    image: "",
-    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    image: image4,
+    technologies: ["React", "Javascript", "Tailwind css",],
     features: [
       "Add and Update Products",
       "Stock Tracking",
@@ -72,8 +77,8 @@ const projects = [
     title: "Expense Tracker",
     category: "Finance Management",
     description: "An application to record expenses, manage budgets, and track spending.",
-    image: "",
-    technologies: ["React", "JavaScript", "Tailwind CSS"],
+    image: image5,
+    technologies: ["React", "JavaScript", "CSS"],
     features: [
       "Add Expenses",
       "Expense Categories",
@@ -88,8 +93,8 @@ const projects = [
     title: "Quiz App",
     category: "Quiz Application",
     description: "An interactive quiz application where users can attempt MCQs and view their results.",
-    image: "",
-    technologies: ["React", "JavaScript", "Tailwind CSS"],
+    image:image6,
+    technologies: ["React", "JavaScript", "CSS"],
     features: [
       "MCQs",
       "Quiz Timer",
@@ -106,8 +111,70 @@ const projects = [
   My Personal  <span className="text-white/85" id='projects'>Project </span>
 </h1>
 
-<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-7 mt-11">
-  {/* yahan project aen gey */}
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-11">
+  {projects.map((project) => (
+    <div
+      key={project.id}
+      className="group bg-slate-900/70 border border-slate-700/60 rounded-2xl overflow-hidden hover:border-cyan-400/60 hover:shadow-[0_0_25px_rgba(34,211,238,0.12)] transition-all duration-300"
+    >
+      {/* Project Image */}
+      <div className="h-52 sm:h-56 overflow-hidden">
+        <img
+          src={project.image}
+          alt={project.title}
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+        />
+      </div>
+
+      {/* Project Content */}
+      <div className="p-5">
+        <span className="text-xs font-semibold text-cyan-400 bg-cyan-400/10 px-3 py-1 rounded-full">
+          {project.category}
+        </span>
+
+        <h3 className="text-xl font-bold text-white mt-4">
+          {project.title}
+        </h3>
+
+        <p className="text-slate-400 text-sm leading-6 mt-2">
+          {project.description}
+        </p>
+
+        {/* Technologies */}
+        <div className="flex flex-wrap gap-2 mt-4">
+          {project.technologies.map((tech, index) => (
+            <span
+              key={index}
+              className="text-xs text-slate-300 bg-slate-800 border border-slate-700 px-2.5 py-1 rounded-md"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+
+        {/* Buttons */}
+        <div className="flex gap-3 mt-6">
+          <a
+            href={project.liveLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 text-center text-sm font-semibold bg-cyan-500 hover:bg-cyan-400 text-slate-950 py-2.5 rounded-lg transition-colors"
+          >
+            Live Demo
+          </a>
+
+          <a
+            href={project.githubLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 text-center text-sm font-semibold border border-slate-600 hover:border-cyan-400 hover:text-cyan-400 text-white py-2.5 rounded-lg transition-colors"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  ))}
 </div>
 
       

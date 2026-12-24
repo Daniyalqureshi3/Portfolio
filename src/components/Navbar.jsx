@@ -33,9 +33,15 @@ const Navbar = () => {
   href="https://wa.me/923233717607"
   target="_blank"
   rel="noopener noreferrer"
-  className="navbar-cta"
+  className="group relative inline-flex items-center gap-3 overflow-hidden rounded-xl border border-cyan-400/40 bg-cyan-400/10 px-6 py-3 font-ClashDisplay text-sm font-semibold tracking-wide text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.08)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:bg-cyan-400 hover:text-slate-950 hover:shadow-[0_0_25px_rgba(34,211,238,0.3)]"
 >
-  Let's Talk <span></span>
+  <span className="transition-transform duration-300 group-hover:scale-110">
+    Let's Talk
+  </span>
+
+  <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">
+    →
+  </span>
 </a>
 
         <button
